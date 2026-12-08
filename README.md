@@ -28,4 +28,4 @@
 
 # 下载合集
 
-[Gitee](https://gitee.com/lhj1618/js-win/releases/) - [Github](https://github.com/lhj1618GitHub/js-win/releases)
+[Gitee](https://gitee.com/lhj1618/js-win/releases/) - [Github](https://github.com/lhj3432/js-win/releases)
